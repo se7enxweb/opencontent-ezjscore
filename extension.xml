@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>eZ JSCore LS</name>
-        <version>//autogentag//</version>
+        <version>1.0.1</version>
+        <status>deprecated</status>
         <copyright>Copyright (C) eZ Systems AS. All rights reserved.</copyright>
         <license>This software is distributed under same license as eZ Publish</license>
         <info_url>https://github.com/ezsystems/ezjscore</info_url>
